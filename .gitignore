@@ -2,7 +2,13 @@
 a.out
 *.exe
 
+# Python
+__pycache__/
+
 # OS
 .DS_Store
+Thumbs.db
 
+# Editor
 .vscode/
+tempCodeRunnerFile.*
